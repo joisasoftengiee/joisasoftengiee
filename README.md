@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi
 
-<!--
-**joisasoftengiee/joisasoftengiee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- I'm currently learning Python and programming fundamentals.
 
-Here are some ideas to get you started:
+# My Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Programming
+
+- Technology
+
+- Learning new things
+
+- Dancing 
+
+# My Goal
+
+- To become a confident programmer by continuously learning and building projects.
+
+- Thanks for visiting my profile! 
